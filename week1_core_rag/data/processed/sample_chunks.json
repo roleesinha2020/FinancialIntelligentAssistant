@@ -1,0 +1,57 @@
+[
+  {
+    "content": "amzn-20251231\nfalse\n2025\nFY\n0001018724\nP4Y0M\nP4Y0M\nP5Y0M\nP5Y0M\nP10Y\nP3Y\nP5Y0M\nP6Y\nP6Y\nP1Y\nP1Y\nhttp://fasb.org/us-gaap/2025#PropertyPlantAndEquipmentAndFinanceLeaseRightOfUseAssetAfterAccumulatedDepreciationAndAmortization\nhttp://fasb.org/us-gaap/2025#PropertyPlantAndEquipmentAndFinanceLeaseRightOfUseAssetAfterAccumulatedDepreciationAndAmortization\nhttp://fasb.org/us-gaap/2025#AccruedLiabilitiesCurrent\nhttp://fasb.org/us-gaap/2025#AccruedLiabilitiesCurrent\nhttp://fasb.org/us-gaap/2025#AccruedLiab...",
+    "metadata": {
+      "company": "AMZN",
+      "source_file": "AMZN_10-K.html",
+      "filing_type": "10-K",
+      "original_length": 311023,
+      "chunk_id": 0,
+      "chunk_length": 958
+    }
+  },
+  {
+    "content": "http://fasb.org/us-gaap/2025#AccruedLiabilitiesCurrent\nhttp://fasb.org/us-gaap/2025#AccruedLiabilitiesCurrent\nhttp://fasb.org/us-gaap/2025#AccruedLiabilitiesCurrent\nhttp://fasb.org/us-gaap/2025#AccruedLiabilitiesCurrent\nhttp://www.amazon.com/20251231#LeaseLiabilityNoncurrent\nhttp://www.amazon.com/20251231#LeaseLiabilityNoncurrent\nhttp://www.amazon.com/20251231#LeaseLiabilityNoncurrent\nhttp://www.amazon.com/20251231#LeaseLiabilityNoncurrent\nP1Y\nP2Y\n50\n392\n416\n358\n383\n412\n469\niso4217:USD\nxbrli:sha...",
+    "metadata": {
+      "company": "AMZN",
+      "source_file": "AMZN_10-K.html",
+      "filing_type": "10-K",
+      "original_length": 311023,
+      "chunk_id": 1,
+      "chunk_length": 989
+    }
+  },
+  {
+    "content": "0001018724\n2023-01-01\n2023-12-31\n0001018724\n2025-12-31\n0001018724\nus-gaap:ProductMember\n2023-01-01\n2023-12-31\n0001018724\nus-gaap:ProductMember\n2024-01-01\n2024-12-31\n0001018724\nus-gaap:ProductMember\n2025-01-01\n2025-12-31\n0001018724\nus-gaap:ServiceMember\n2023-01-01\n2023-12-31\n0001018724\nus-gaap:ServiceMember\n2024-01-01\n2024-12-31\n0001018724\nus-gaap:ServiceMember\n2025-01-01\n2025-12-31\n0001018724\nus-gaap:CommonStockMember\n2022-12-31\n0001018724\nus-gaap:TreasuryStockCommonMember\n2022-12-31\n0001018724\n...",
+    "metadata": {
+      "company": "AMZN",
+      "source_file": "AMZN_10-K.html",
+      "filing_type": "10-K",
+      "original_length": 311023,
+      "chunk_id": 2,
+      "chunk_length": 998
+    }
+  },
+  {
+    "content": "2023-01-01\n2023-12-31\n0001018724\nus-gaap:CommonStockMember\n2023-01-01\n2023-12-31\n0001018724\nus-gaap:AdditionalPaidInCapitalMember\n2023-01-01\n2023-12-31\n0001018724\nus-gaap:CommonStockMember\n2023-12-31\n0001018724\nus-gaap:TreasuryStockCommonMember\n2023-12-31\n0001018724\nus-gaap:AdditionalPaidInCapitalMember\n2023-12-31\n0001018724\nus-gaap:AccumulatedOtherComprehensiveIncomeMember\n2023-12-31\n0001018724\nus-gaap:RetainedEarningsMember\n2023-12-31\n0001018724\nus-gaap:RetainedEarningsMember\n2024-01-01\n2024-1...",
+    "metadata": {
+      "company": "AMZN",
+      "source_file": "AMZN_10-K.html",
+      "filing_type": "10-K",
+      "original_length": 311023,
+      "chunk_id": 3,
+      "chunk_length": 995
+    }
+  },
+  {
+    "content": "2024-12-31\n0001018724\nus-gaap:AdditionalPaidInCapitalMember\n2024-12-31\n0001018724\nus-gaap:AccumulatedOtherComprehensiveIncomeMember\n2024-12-31\n0001018724\nus-gaap:RetainedEarningsMember\n2024-12-31\n0001018724\nus-gaap:RetainedEarningsMember\n2025-01-01\n2025-12-31\n0001018724\nus-gaap:AccumulatedOtherComprehensiveIncomeMember\n2025-01-01\n2025-12-31\n0001018724\nus-gaap:CommonStockMember\n2025-01-01\n2025-12-31\n0001018724\nus-gaap:AdditionalPaidInCapitalMember\n2025-01-01\n2025-12-31\n0001018724\nus-gaap:CommonSt...",
+    "metadata": {
+      "company": "AMZN",
+      "source_file": "AMZN_10-K.html",
+      "filing_type": "10-K",
+      "original_length": 311023,
+      "chunk_id": 4,
+      "chunk_length": 994
+    }
+  }
+]
